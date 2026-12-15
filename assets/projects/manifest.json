@@ -1,0 +1,523 @@
+{
+  "width": 840,
+  "height": 480,
+  "frames": 50,
+  "duration_ms": 6000,
+  "illustrations": [
+    {
+      "slug": "home-brain",
+      "repo": "home-brain",
+      "title": [
+        "Home Brain"
+      ],
+      "description": [
+        "An AI council for a simulated",
+        "home, connected through Redis."
+      ],
+      "category": "MULTI-AGENT SYSTEMS",
+      "accent": "#68ded3",
+      "tags": [
+        "8 agent roles",
+        "3D prototype"
+      ],
+      "stack": "Python \u00b7 Redis \u00b7 FastAPI \u00b7 Three.js",
+      "art": "home",
+      "status": "Prototype",
+      "group": "featured",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 79207,
+      "gif_sha256": "79345d4fec2fd536a9c03f9f6d51beca905caa9673e2df4254de54cadc73a151"
+    },
+    {
+      "slug": "llm-research",
+      "repo": "llm-response-similarity",
+      "title": [
+        "LLM Response",
+        "Similarity"
+      ],
+      "description": [
+        "Investigating behavioral alignment",
+        "and memorization in language models."
+      ],
+      "category": "LANGUAGE MODEL RESEARCH",
+      "accent": "#b8a4ff",
+      "tags": [
+        "Purity \u00b7 DMS \u00b7 ParaScore"
+      ],
+      "stack": "PyTorch \u00b7 Transformers \u00b7 BERTScore",
+      "art": "llm",
+      "status": "Research",
+      "group": "featured",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 77639,
+      "gif_sha256": "c65ed55d79ce5cec9b213804ab2b8101ae0d60fa3ddf04929ff6d0a6132fd3e4"
+    },
+    {
+      "slug": "flightops",
+      "repo": null,
+      "title": [
+        "FlightOps AI"
+      ],
+      "description": [
+        "Flight delay recovery prediction",
+        "for airline operations decisions."
+      ],
+      "category": "AVIATION DECISION SUPPORT",
+      "accent": "#80c9ff",
+      "tags": [
+        "Recovery minutes",
+        "Human decision"
+      ],
+      "stack": "LightGBM \u00b7 PyTorch \u00b7 FastAPI",
+      "art": "flight",
+      "status": "Private project",
+      "group": "featured",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 86049,
+      "gif_sha256": "451a4b3e21a4e1562161ccfceb95c0a692f5a5405553ea8c82cf6b137d31b6d2"
+    },
+    {
+      "slug": "cdc-chri",
+      "repo": "cdc-chronic-health-risk",
+      "title": [
+        "CDC Chronic",
+        "Health Risk"
+      ],
+      "description": [
+        "Mapping chronic disease burden",
+        "across U.S. census tracts."
+      ],
+      "category": "PUBLIC HEALTH RESEARCH",
+      "accent": "#7de0ba",
+      "tags": [
+        "10 diseases",
+        "PCA \u00b7 CHRI"
+      ],
+      "stack": "XGBoost \u00b7 SHAP \u00b7 Geo-analysis",
+      "art": "map",
+      "status": "Research",
+      "group": "featured",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 135992,
+      "gif_sha256": "1dcad816e5f6c023e9fe3cbcfdba232bdba971803d9604815523cab44e4c0915"
+    },
+    {
+      "slug": "jarvis",
+      "repo": "jarvis-assistant",
+      "title": [
+        "Jarvis Assistant"
+      ],
+      "description": [
+        "A macOS assistant with local speech,",
+        "model routing, and risk-tiered actions."
+      ],
+      "category": "PERSONAL AI SYSTEMS",
+      "accent": "#b8a4ff",
+      "tags": [
+        "Local STT",
+        "Model routing"
+      ],
+      "stack": "Python \u00b7 whisper.cpp \u00b7 Ollama",
+      "art": "voice",
+      "status": "In development",
+      "group": "featured",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 107492,
+      "gif_sha256": "c741daee1df521dd7836206f5623981cb3ebff8e7df1f787275d73515be41955"
+    },
+    {
+      "slug": "silent-signal",
+      "repo": "silent-signal",
+      "title": [
+        "Silent Signal"
+      ],
+      "description": [
+        "Recognizing emergency gestures",
+        "from body keypoints and motion."
+      ],
+      "category": "TEMPORAL COMPUTER VISION",
+      "accent": "#ffb183",
+      "tags": [
+        "9 gestures",
+        "Motion BiLSTM"
+      ],
+      "stack": "PyTorch \u00b7 MediaPipe \u00b7 OpenCV",
+      "art": "gesture",
+      "status": "Research",
+      "group": "featured",
+      "encoded_frames": 44,
+      "duration_ms": 6000,
+      "gif_bytes": 96608,
+      "gif_sha256": "f896df7e2121666d7e75cb8b3c6bd5f1e20081e9eb61e29fb9351b565fc35bd5"
+    },
+    {
+      "slug": "crack-detection",
+      "repo": "structural-crack-detection",
+      "title": [
+        "Structural Crack",
+        "Detection"
+      ],
+      "description": [
+        "Transfer learning for concrete",
+        "inspection and defect classification."
+      ],
+      "category": "INFRASTRUCTURE VISION",
+      "accent": "#ffca7d",
+      "tags": [
+        "SDNET2018",
+        "EfficientNet-B0"
+      ],
+      "stack": "PyTorch \u00b7 Transfer learning",
+      "art": "crack",
+      "status": "Project",
+      "group": "vision",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 74266,
+      "gif_sha256": "4bf0ee8eea0c5634758b4704cbdd4f144c046201989daf6d0112c9e7fdbadfff"
+    },
+    {
+      "slug": "cancer-detection",
+      "repo": "histopathologic-cancer-detection",
+      "title": [
+        "Histopathologic",
+        "Cancer Detection"
+      ],
+      "description": [
+        "Classifying metastatic cancer",
+        "in stained tissue image patches."
+      ],
+      "category": "MEDICAL IMAGE RESEARCH",
+      "accent": "#f6a1cf",
+      "tags": [
+        "H&E tissue",
+        "DenseNet121"
+      ],
+      "stack": "PyTorch \u00b7 CNNs \u00b7 Model evaluation",
+      "art": "cells",
+      "status": "Research",
+      "group": "vision",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 97059,
+      "gif_sha256": "25cbce6d133d81a9835564ee61b237f12cd69f7ce07162a7ae9ca94002245fa8"
+    },
+    {
+      "slug": "plant-disease",
+      "repo": "plant-disease-detection",
+      "title": [
+        "Plant Disease",
+        "Detection"
+      ],
+      "description": [
+        "Leaf classification connected",
+        "to a database and ETL pipeline."
+      ],
+      "category": "VISION + DATA ENGINEERING",
+      "accent": "#9bdf8d",
+      "tags": [
+        "38 classes",
+        "ResNet9"
+      ],
+      "stack": "PyTorch \u00b7 SQL Server \u00b7 SSIS",
+      "art": "plant",
+      "status": "Project",
+      "group": "vision",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 75193,
+      "gif_sha256": "2fd4ebf0180eade6677c086d6537d1d5eacc533f0541e99a438efe049fa69384"
+    },
+    {
+      "slug": "intel-scenes",
+      "repo": "intel-image-classification",
+      "title": [
+        "Intel Scene",
+        "Classification"
+      ],
+      "description": [
+        "Recognizing natural and urban",
+        "scenes through transfer learning."
+      ],
+      "category": "SCENE UNDERSTANDING",
+      "accent": "#80c9ff",
+      "tags": [
+        "6 categories",
+        "ResNet50"
+      ],
+      "stack": "PyTorch \u00b7 torchvision",
+      "art": "scene",
+      "status": "Project",
+      "group": "vision",
+      "encoded_frames": 6,
+      "duration_ms": 6000,
+      "gif_bytes": 40947,
+      "gif_sha256": "7b6f518893964a4fc65bf09fcaf2eed9847eded81f6878fccf71cc36068cfc3a"
+    },
+    {
+      "slug": "keypoints",
+      "repo": "Keypoints_spidy_vision",
+      "title": [
+        "Keypoints",
+        "Spidy Vision"
+      ],
+      "description": [
+        "On-device pose landmarks streamed",
+        "to a live browser dashboard."
+      ],
+      "category": "EDGE POSE ESTIMATION",
+      "accent": "#68ded3",
+      "tags": [
+        "NVIDIA Jetson",
+        "Pose landmarks"
+      ],
+      "stack": "Python \u00b7 OpenCV \u00b7 Flask",
+      "art": "pose",
+      "status": "Project",
+      "group": "vision",
+      "encoded_frames": 44,
+      "duration_ms": 6000,
+      "gif_bytes": 99667,
+      "gif_sha256": "73e24db98e40fc98ea19acbabb6144f096d439a600d87cd3ac9d0474658f44df"
+    },
+    {
+      "slug": "web-anomaly",
+      "repo": "spiderman-anomaly-detection",
+      "title": [
+        "W.E.B Anomaly",
+        "Detection"
+      ],
+      "description": [
+        "Edge object detection with",
+        "rules, event logs, and alerts."
+      ],
+      "category": "EDGE VIDEO ANALYTICS",
+      "accent": "#ff9b96",
+      "tags": [
+        "Jetson inference",
+        "Rule engine"
+      ],
+      "stack": "SSD-MobileNet-v2 \u00b7 Flask \u00b7 OpenCV",
+      "art": "camera",
+      "status": "Project",
+      "group": "vision",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 90838,
+      "gif_sha256": "91e211a6a1edcf9c40de8d0cfc403fc2ec9aa44f327caf60d81f3ff87a6c9643"
+    },
+    {
+      "slug": "maryland-chri",
+      "repo": "md-chronic-health-risk",
+      "title": [
+        "Maryland",
+        "Health Risk"
+      ],
+      "description": [
+        "Comparing crude and age-adjusted",
+        "disease burden across counties."
+      ],
+      "category": "REGIONAL HEALTH ANALYTICS",
+      "accent": "#7de0ba",
+      "tags": [
+        "24 counties",
+        "Interactive map"
+      ],
+      "stack": "CDC PLACES \u00b7 PCA \u00b7 AHRF",
+      "art": "compare",
+      "status": "Research",
+      "group": "data",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 125961,
+      "gif_sha256": "d73e8cdcae94f8d22112522411bb6f1e0be016758117b7e00b6a642e336cdd29"
+    },
+    {
+      "slug": "gaming-stocks",
+      "repo": "gaming-stock-prediction",
+      "title": [
+        "Gaming Stock",
+        "Prediction"
+      ],
+      "description": [
+        "A Spark pipeline for next-day",
+        "close-price regression."
+      ],
+      "category": "DISTRIBUTED MACHINE LEARNING",
+      "accent": "#80c9ff",
+      "tags": [
+        "22 tickers",
+        "Spark GBT"
+      ],
+      "stack": "PySpark \u00b7 MongoDB \u00b7 Gradio",
+      "art": "chart",
+      "status": "Project",
+      "group": "data",
+      "encoded_frames": 45,
+      "duration_ms": 6000,
+      "gif_bytes": 97391,
+      "gif_sha256": "91bc7b19975129db042fac8eeffaad1491bfbe85bf40c17980523b72cecc358c"
+    },
+    {
+      "slug": "ev-adoption",
+      "repo": "ev-adoption-analysis",
+      "title": [
+        "EV Adoption",
+        "Analysis"
+      ],
+      "description": [
+        "Exploring vehicle registrations",
+        "and public charging infrastructure."
+      ],
+      "category": "ENERGY DATA STORYTELLING",
+      "accent": "#9bdf8d",
+      "tags": [
+        "DOE data",
+        "2007\u20132024"
+      ],
+      "stack": "Pandas \u00b7 Matplotlib \u00b7 Seaborn",
+      "art": "car",
+      "status": "Analysis",
+      "group": "data",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 84409,
+      "gif_sha256": "c2e123abe0018c007b978121b9774e6f11c1fb2c01a9ce2c4505a00f96479e41"
+    },
+    {
+      "slug": "exoplanets",
+      "repo": "exoplanet-discovery-analysis",
+      "title": [
+        "Exoplanet",
+        "Discovery"
+      ],
+      "description": [
+        "A data story of new worlds,",
+        "discovery methods, and missions."
+      ],
+      "category": "ASTRONOMY DATA STORYTELLING",
+      "accent": "#b8a4ff",
+      "tags": [
+        "NASA archive",
+        "TAP API"
+      ],
+      "stack": "Python \u00b7 Pandas \u00b7 Visualization",
+      "art": "orbit",
+      "status": "Analysis",
+      "group": "data",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 94805,
+      "gif_sha256": "83ac0491b4d284504914cd9928dd3783cb1c694d4a1b3f470628cdeeb5abb23d"
+    },
+    {
+      "slug": "payment-fraud",
+      "repo": "payment-fraud-analytics",
+      "title": [
+        "Payment Fraud",
+        "Analytics"
+      ],
+      "description": [
+        "Transaction scoring with boosted",
+        "trees and feature explanations."
+      ],
+      "category": "EXPLAINABLE MACHINE LEARNING",
+      "accent": "#ffca7d",
+      "tags": [
+        "Temporal split",
+        "SHAP"
+      ],
+      "stack": "XGBoost \u00b7 LightGBM \u00b7 FastAPI",
+      "art": "payment",
+      "status": "Pipeline",
+      "group": "data",
+      "encoded_frames": 36,
+      "duration_ms": 6000,
+      "gif_bytes": 55779,
+      "gif_sha256": "302e52dea779b0e222334a2ed79cc75d358965cef99af947cb596a3d025ffb78"
+    },
+    {
+      "slug": "satellite",
+      "repo": "satellite-anomaly-detection",
+      "title": [
+        "Satellite",
+        "Anomaly Detection"
+      ],
+      "description": [
+        "An autoencoder foundation for",
+        "NASA spacecraft telemetry analysis."
+      ],
+      "category": "TIME-SERIES MACHINE LEARNING",
+      "accent": "#80c9ff",
+      "tags": [
+        "NASA SMAP / MSL",
+        "LSTM AE"
+      ],
+      "stack": "PyTorch \u00b7 NumPy \u00b7 MLflow",
+      "art": "satellite",
+      "status": "In development",
+      "group": "data",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 180667,
+      "gif_sha256": "6eda0438473b72629c65a2b70a2a3c7bb28172f8ac8ca4de38471f2de8041341"
+    },
+    {
+      "slug": "health-rag",
+      "repo": "health-rag-assistant",
+      "title": [
+        "CDC Health",
+        "RAG Assistant"
+      ],
+      "description": [
+        "Retrieving public health reports",
+        "to support source-cited answers."
+      ],
+      "category": "RETRIEVAL-AUGMENTED GENERATION",
+      "accent": "#68ded3",
+      "tags": [
+        "CDC MMWR",
+        "Local LLM"
+      ],
+      "stack": "ChromaDB \u00b7 Ollama \u00b7 FastAPI",
+      "art": "documents",
+      "status": "Pipeline",
+      "group": "data",
+      "encoded_frames": 47,
+      "duration_ms": 6000,
+      "gif_bytes": 64445,
+      "gif_sha256": "170847f3ae0cb622f90859116e25047b6217d40aaa430401dd2073fc53eeb39d"
+    },
+    {
+      "slug": "mlops",
+      "repo": "mlops-model-serving",
+      "title": [
+        "MLOps",
+        "Model Serving"
+      ],
+      "description": [
+        "Training, experiment tracking,",
+        "model registration, and API serving."
+      ],
+      "category": "MACHINE LEARNING SYSTEMS",
+      "accent": "#b8a4ff",
+      "tags": [
+        "Model registry",
+        "REST API"
+      ],
+      "stack": "MLflow \u00b7 FastAPI \u00b7 Docker",
+      "art": "pipeline",
+      "status": "Pipeline",
+      "group": "data",
+      "encoded_frames": 50,
+      "duration_ms": 6000,
+      "gif_bytes": 67742,
+      "gif_sha256": "2cd0c8c9e7882d857dbd2b586e4afb6ef744855a8c12b5609f116b37b1ae0a2c"
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=%E2%9C%88%EF%B8%8F+FlightOps+AI+%E2%80%94+predicting+delays+before+they+happen;%E2%9C%88%EF%B8%8F+MAE+8.3+min+%C2%B7+0.15+ms+CoreML+%C2%B7+22+AI+models;%E2%9C%88%EF%B8%8F+F9+%C2%B7+UA+%C2%B7+WN+%C2%B7+2023%E2%80%932025+BTS+data)](https://github.com/VenuBandi/flightops-ai)
+**Applied AI · Multi-agent systems · Machine learning research**
 
 # Venu Bandi
 
-MS Data Science · UMBC
+MPS Data Science · UMBC
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/venubandi1)
-[![CDC Live Map](https://img.shields.io/badge/Live%20Map-CDC%20Health%20Risk-brightgreen?style=flat-square)](https://venubandi.github.io/cdc-chronic-health-risk/)
+[![CDC Live Map](https://img.shields.io/badge/Live%20Map-CDC%20Health%20Risk-brightgreen?style=flat-square)](https://venubandi.github.io/cdc-chronic-health-risk/interactive_map/)
 [![Profile views](https://komarev.com/ghpvc/?username=VenuBandi&color=3B82F6&style=flat-square&label=views)](https://github.com/VenuBandi)
 
 ---
@@ -33,7 +33,7 @@ MS Data Science · UMBC
 <tr>
 <td>
 
-### ✈️ [FlightOps AI](https://github.com/VenuBandi/flightops-ai)
+### FlightOps AI · Private development
 
 Real-time flight delay recovery decision support for airline operations — built for dispatchers who need actionable answers in under a second.
 
@@ -57,16 +57,152 @@ R7 ensemble · LGB + Neural · Conformal prediction intervals · iOS app
 
 ## Featured Projects
 
+AI systems, applied research, and data engineering. Each card opens the project repository; FlightOps links to its overview because its source is private. The animations are project illustrations.
+
+[LLM applications](https://venubandi.github.io/llm-response-similarity/tools/applications_dashboard.html) · [Diagnostic lab](https://venubandi.github.io/llm-response-similarity/tools/llm_diagnostic_lab.html) · [National health map](https://venubandi.github.io/cdc-chronic-health-risk/interactive_map/) · [Maryland map](https://venubandi.github.io/md-chronic-health-risk/map/)
+
 <p align="center">
-  <a href="https://github.com/VenuBandi/flightops-ai"><img src="./card-flightops.svg" width="49%" alt="FlightOps AI — real-time flight delay recovery, MAE 8.3 min, CoreML 0.15ms"/></a>
-  <a href="https://venubandi.github.io/cdc-chronic-health-risk/"><img src="./card-cdc.svg" width="49%" alt="CDC Chronic Health Risk — R² 0.86-0.98 across 73k census tracts"/></a>
-  <a href="https://github.com/VenuBandi/structural-crack-detection"><img src="./card-crack.svg" width="49%" alt="Structural Crack Detection — 92.5% accuracy, 0.848 recall, EfficientNet-B0"/></a>
-  <a href="https://github.com/VenuBandi/silent-signal"><img src="./card-silent.svg" width="49%" alt="Silent Signal — emergency gesture recognition, Danger F1 0.91, 2563 FPS"/></a>
-  <a href="https://github.com/VenuBandi/histopathologic-cancer-detection"><img src="./card-cancer.svg" width="49%" alt="Histopathologic Cancer Detection — ROC-AUC 0.9625, DenseNet121"/></a>
-  <a href="https://github.com/VenuBandi/gaming-stock-prediction"><img src="./card-stocks.svg" width="49%" alt="Gaming Stock Prediction — R² 0.9629, 334k rows, PySpark GBT"/></a>
-  <a href="https://github.com/VenuBandi/jarvis-assistant"><img src="./card-jarvis.svg" width="49%" alt="Jarvis Assistant — always-on macOS AI, multi-brain routing, risk-tiered"/></a>
-  <a href="https://github.com/VenuBandi/spiderman-anomaly-detection"><img src="./card-anomaly.svg" width="49%" alt="W.E.B Anomaly Detection — SSD-Mobilenet-v2 on Jetson, live alerts"/></a>
+  <a href="https://github.com/VenuBandi/home-brain">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/home-brain.png">
+      <img src="./assets/projects/home-brain.gif" width="400" alt="Home Brain — An AI council for a simulated home, connected through Redis.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/llm-response-similarity">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/llm-research.png">
+      <img src="./assets/projects/llm-research.gif" width="400" alt="LLM Response Similarity — Investigating behavioral alignment and memorization in language models.">
+    </picture>
+  </a>
+  <a href="#currently-building">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/flightops.png">
+      <img src="./assets/projects/flightops.gif" width="400" alt="FlightOps AI — Flight delay recovery prediction for airline operations decisions.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/cdc-chronic-health-risk">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/cdc-chri.png">
+      <img src="./assets/projects/cdc-chri.gif" width="400" alt="CDC Chronic Health Risk — Mapping chronic disease burden across U.S. census tracts.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/jarvis-assistant">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/jarvis.png">
+      <img src="./assets/projects/jarvis.gif" width="400" alt="Jarvis Assistant — A macOS assistant with local speech, model routing, and risk-tiered actions.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/silent-signal">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/silent-signal.png">
+      <img src="./assets/projects/silent-signal.gif" width="400" alt="Silent Signal — Recognizing emergency gestures from body keypoints and motion.">
+    </picture>
+  </a>
 </p>
+
+### Computer Vision & Edge AI
+
+<p align="center">
+  <a href="https://github.com/VenuBandi/structural-crack-detection">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/crack-detection.png">
+      <img src="./assets/projects/crack-detection.gif" width="400" alt="Structural Crack Detection — Transfer learning for concrete inspection and defect classification.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/histopathologic-cancer-detection">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/cancer-detection.png">
+      <img src="./assets/projects/cancer-detection.gif" width="400" alt="Histopathologic Cancer Detection — Classifying metastatic cancer in stained tissue image patches.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/plant-disease-detection">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/plant-disease.png">
+      <img src="./assets/projects/plant-disease.gif" width="400" alt="Plant Disease Detection — Leaf classification connected to a database and ETL pipeline.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/intel-image-classification">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/intel-scenes.png">
+      <img src="./assets/projects/intel-scenes.gif" width="400" alt="Intel Scene Classification — Recognizing natural and urban scenes through transfer learning.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/Keypoints_spidy_vision">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/keypoints.png">
+      <img src="./assets/projects/keypoints.gif" width="400" alt="Keypoints Spidy Vision — On-device pose landmarks streamed to a live browser dashboard.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/spiderman-anomaly-detection">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/web-anomaly.png">
+      <img src="./assets/projects/web-anomaly.gif" width="400" alt="W.E.B Anomaly Detection — Edge object detection with rules, event logs, and alerts.">
+    </picture>
+  </a>
+</p>
+
+### Data Science & ML Pipelines
+
+<p align="center">
+  <a href="https://github.com/VenuBandi/md-chronic-health-risk">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/maryland-chri.png">
+      <img src="./assets/projects/maryland-chri.gif" width="400" alt="Maryland Health Risk — Comparing crude and age-adjusted disease burden across counties.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/gaming-stock-prediction">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/gaming-stocks.png">
+      <img src="./assets/projects/gaming-stocks.gif" width="400" alt="Gaming Stock Prediction — A Spark pipeline for next-day close-price regression.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/ev-adoption-analysis">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/ev-adoption.png">
+      <img src="./assets/projects/ev-adoption.gif" width="400" alt="EV Adoption Analysis — Exploring vehicle registrations and public charging infrastructure.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/exoplanet-discovery-analysis">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/exoplanets.png">
+      <img src="./assets/projects/exoplanets.gif" width="400" alt="Exoplanet Discovery — A data story of new worlds, discovery methods, and missions.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/payment-fraud-analytics">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/payment-fraud.png">
+      <img src="./assets/projects/payment-fraud.gif" width="400" alt="Payment Fraud Analytics — Transaction scoring with boosted trees and feature explanations.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/satellite-anomaly-detection">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/satellite.png">
+      <img src="./assets/projects/satellite.gif" width="400" alt="Satellite Anomaly Detection — An autoencoder foundation for NASA spacecraft telemetry analysis.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/health-rag-assistant">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/health-rag.png">
+      <img src="./assets/projects/health-rag.gif" width="400" alt="CDC Health RAG Assistant — Retrieving public health reports to support source-cited answers.">
+    </picture>
+  </a>
+  <a href="https://github.com/VenuBandi/mlops-model-serving">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/mlops.png">
+      <img src="./assets/projects/mlops.gif" width="400" alt="MLOps Model Serving — Training, experiment tracking, model registration, and API serving.">
+    </picture>
+  </a>
+</p>
+
+<details>
+<summary>Earlier gesture research and project lineage</summary>
+
+- [Real-Time Gesture Recognition V1](https://github.com/VenuBandi/real-time-gesture-recognition-system): the original hand-keypoint LSTM prototype.
+- [Silent Signal — original college version](https://github.com/VenuBandi/silent-signal-gesture-recognition): archived predecessor of the maintained Silent Signal project above.
+
+</details>
+
+<sub>Cards have still-image alternatives for reduced-motion preferences. [Illustration sources and regeneration](assets/projects/README.md).</sub>
 
 ---
 
