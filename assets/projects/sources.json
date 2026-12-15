@@ -1,0 +1,107 @@
+[
+  {
+    "repository": "VenuBandi/mlops-model-serving",
+    "source": "https://github.com/VenuBandi/mlops-model-serving/blob/main/README.md",
+    "readme_sha": "d0a5421a348cadaf90b43166fff4f774d2cd5243"
+  },
+  {
+    "repository": "VenuBandi/ev-adoption-analysis",
+    "source": "https://github.com/VenuBandi/ev-adoption-analysis/blob/main/README.md",
+    "readme_sha": "508dd6ad0dc17a7923870775d0505c4508303f33"
+  },
+  {
+    "repository": "VenuBandi/payment-fraud-analytics",
+    "source": "https://github.com/VenuBandi/payment-fraud-analytics/blob/main/README.md",
+    "readme_sha": "e4b302091c7f7a4b449e0a464e9c86e147f4825e"
+  },
+  {
+    "repository": "VenuBandi/satellite-anomaly-detection",
+    "source": "https://github.com/VenuBandi/satellite-anomaly-detection/blob/main/README.md",
+    "readme_sha": "034f107eeca5922ef8799a51fb046e9de8e85dd8"
+  },
+  {
+    "repository": "VenuBandi/cdc-chronic-health-risk",
+    "source": "https://github.com/VenuBandi/cdc-chronic-health-risk/blob/main/README.md",
+    "readme_sha": "3dc1d915dda034b458d10783471251bd2c881e74"
+  },
+  {
+    "repository": "VenuBandi/silent-signal-gesture-recognition",
+    "source": "https://github.com/VenuBandi/silent-signal-gesture-recognition/blob/main/README.md",
+    "readme_sha": "373491f780be4a3f98bf7f5ac6483071c7de3dd7"
+  },
+  {
+    "repository": "VenuBandi/home-brain",
+    "source": "https://github.com/VenuBandi/home-brain/blob/main/README.md",
+    "readme_sha": "3bea391aed78f97b7334bfa137a5363cf782df6e"
+  },
+  {
+    "repository": "VenuBandi/gaming-stock-prediction",
+    "source": "https://github.com/VenuBandi/gaming-stock-prediction/blob/main/README.md",
+    "readme_sha": "73cab129e340bb88db72ef466098fc35a3ed5617"
+  },
+  {
+    "repository": "VenuBandi/llm-response-similarity",
+    "source": "https://github.com/VenuBandi/llm-response-similarity/blob/main/README.md",
+    "readme_sha": "8a0cf46d614b8ca9c97d384c3f7804974906d09d"
+  },
+  {
+    "repository": "VenuBandi/real-time-gesture-recognition-system",
+    "source": "https://github.com/VenuBandi/real-time-gesture-recognition-system/blob/main/README.md",
+    "readme_sha": "7cc398fba59cf290b5543b1315b268cbaf551f0c"
+  },
+  {
+    "repository": "VenuBandi/structural-crack-detection",
+    "source": "https://github.com/VenuBandi/structural-crack-detection/blob/main/README.md",
+    "readme_sha": "2c5aa10887855ce0c213253cc4776ebe1bd314d0"
+  },
+  {
+    "repository": "VenuBandi/silent-signal",
+    "source": "https://github.com/VenuBandi/silent-signal/blob/main/README.md",
+    "readme_sha": "783d2f6b0609418048c15a7d60f7c8f3bcfc8475"
+  },
+  {
+    "repository": "VenuBandi/health-rag-assistant",
+    "source": "https://github.com/VenuBandi/health-rag-assistant/blob/main/README.md",
+    "readme_sha": "885f37b8b704ea9e4b316eec5c933b76a2ef53c2"
+  },
+  {
+    "repository": "VenuBandi/jarvis-assistant",
+    "source": "https://github.com/VenuBandi/jarvis-assistant/blob/main/README.md",
+    "readme_sha": "bb798972047b50bcaa939a3d3470e539973e3ceb"
+  },
+  {
+    "repository": "VenuBandi/exoplanet-discovery-analysis",
+    "source": "https://github.com/VenuBandi/exoplanet-discovery-analysis/blob/main/README.md",
+    "readme_sha": "3aa2433a86457f84b8e459a1bb6646e80293e8a8"
+  },
+  {
+    "repository": "VenuBandi/histopathologic-cancer-detection",
+    "source": "https://github.com/VenuBandi/histopathologic-cancer-detection/blob/main/README.md",
+    "readme_sha": "5369df892d39f717a71f8482f4156d1a988e56e4"
+  },
+  {
+    "repository": "VenuBandi/Keypoints_spidy_vision",
+    "source": "https://github.com/VenuBandi/Keypoints_spidy_vision/blob/main/README.md",
+    "readme_sha": "204c25b12c47cd48f96fcac6958cc464a0406c48"
+  },
+  {
+    "repository": "VenuBandi/spiderman-anomaly-detection",
+    "source": "https://github.com/VenuBandi/spiderman-anomaly-detection/blob/main/README.md",
+    "readme_sha": "839c849f00b5eeac726aea14de6bbb00248cd57d"
+  },
+  {
+    "repository": "VenuBandi/intel-image-classification",
+    "source": "https://github.com/VenuBandi/intel-image-classification/blob/main/README.md",
+    "readme_sha": "dd59e8a2a281588169c592ecb2535590a37c7706"
+  },
+  {
+    "repository": "VenuBandi/md-chronic-health-risk",
+    "source": "https://github.com/VenuBandi/md-chronic-health-risk/blob/main/README.md",
+    "readme_sha": "b83ac2cf9e5cea37a66214af879e3f40d362b0da"
+  },
+  {
+    "repository": "VenuBandi/plant-disease-detection",
+    "source": "https://github.com/VenuBandi/plant-disease-detection/blob/main/README.md",
+    "readme_sha": "5a825f2ff758135eff80772a8fad0b729be12de7"
+  }
+]
